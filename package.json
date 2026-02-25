@@ -1,0 +1,16 @@
+{
+    "name": "bun-unhappy-bundle",
+    "module": "index.ts",
+    "type": "module",
+    "private": true,
+    "version": "1.0.0",
+    "devDependencies": {
+        "@types/bun": "latest"
+    },
+    "peerDependencies": {
+        "typescript": "^5"
+    },
+    "bundleDependencies": [
+        "bun-happy-bundle"
+    ]
+}
